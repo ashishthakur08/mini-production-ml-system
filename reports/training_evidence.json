@@ -1,0 +1,433 @@
+{
+  "data_audit": {
+    "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "raw_rows": 284807,
+    "raw_frauds": 492,
+    "removed_exact_duplicates": 1081,
+    "removed_duplicate_frauds": 19,
+    "retained_rows": 283726
+  },
+  "seed": 42,
+  "temporal_cutoffs": [
+    84692.0,
+    126512.0,
+    139298.0,
+    151320.0
+  ],
+  "windows": {
+    "fit": {
+      "rows": 141863,
+      "frauds": 262,
+      "first_time": 0.0,
+      "last_time": 84692.0
+    },
+    "selection": {
+      "rows": 42558,
+      "frauds": 88,
+      "first_time": 84693.0,
+      "last_time": 126512.0
+    },
+    "calibration": {
+      "rows": 28374,
+      "frauds": 30,
+      "first_time": 126513.0,
+      "last_time": 139298.0
+    },
+    "policy": {
+      "rows": 28374,
+      "frauds": 41,
+      "first_time": 139299.0,
+      "last_time": 151320.0
+    },
+    "test": {
+      "rows": 42557,
+      "frauds": 52,
+      "first_time": 151321.0,
+      "last_time": 172792.0
+    }
+  },
+  "selection_average_precision": {
+    "logistic": 0.818598093002297,
+    "boost_unweighted": 0.5713789947766547,
+    "boost_weight_15": 0.6099725191534061,
+    "boost_weight_35": 0.7829828318100397
+  },
+  "primary_model": "boost_weight_35",
+  "review_share": 0.0015,
+  "review_cost_eur": 5.0,
+  "chargeback_cost_eur": 10.0,
+  "validation_policies": {
+    "primary": {
+      "threshold": 0.1493694920270858,
+      "alerts": 41,
+      "allowed_alerts": 42
+    },
+    "fallback": {
+      "threshold": 0.108724104094137,
+      "alerts": 42,
+      "allowed_alerts": 42
+    }
+  },
+  "heldout_results": {
+    "no_review": {
+      "average_precision": 0.0012218906407876495,
+      "brier": 0.0012207882010560585,
+      "precision": 0,
+      "recall": 0.0,
+      "review_count": 0,
+      "reviews_per_10000": 0.0,
+      "fraud_value_referred_eur": 0.0,
+      "modelled_cost_eur": 6688.88,
+      "tp": 0,
+      "fp": 0,
+      "fn": 52,
+      "tn": 42505
+    },
+    "primary": {
+      "average_precision": 0.7460098700594449,
+      "brier": 0.0004582115328618302,
+      "precision": 0.7708333333333334,
+      "recall": 0.7115384615384616,
+      "review_count": 48,
+      "reviews_per_10000": 11.278990530347533,
+      "fraud_value_referred_eur": 2251.5699999999997,
+      "modelled_cost_eur": 4307.3099999999995,
+      "tp": 37,
+      "fp": 11,
+      "fn": 15,
+      "tn": 42494
+    },
+    "fallback": {
+      "average_precision": 0.6513527247074855,
+      "brier": 0.0006534641857640811,
+      "precision": 0.68,
+      "recall": 0.6538461538461539,
+      "review_count": 50,
+      "reviews_per_10000": 11.748948469112014,
+      "fraud_value_referred_eur": 3429.31,
+      "modelled_cost_eur": 3169.57,
+      "tp": 34,
+      "fp": 16,
+      "fn": 18,
+      "tn": 42489
+    }
+  },
+  "paired_cost_difference_interval_eur": [
+    -766.2125,
+    4455.484999999999
+  ],
+  "shift": {
+    "future_window": {
+      "V1": {
+        "psi": 1.61418,
+        "ks": 0.417,
+        "missing_change_pp": 0.0
+      },
+      "V2": {
+        "psi": 0.0271,
+        "ks": 0.0444,
+        "missing_change_pp": 0.0
+      },
+      "V3": {
+        "psi": 1.54561,
+        "ks": 0.5388,
+        "missing_change_pp": 0.0
+      },
+      "V4": {
+        "psi": 0.25361,
+        "ks": 0.186,
+        "missing_change_pp": 0.0
+      },
+      "V5": {
+        "psi": 0.35708,
+        "ks": 0.2662,
+        "missing_change_pp": 0.0
+      },
+      "V6": {
+        "psi": 0.10608,
+        "ks": 0.1382,
+        "missing_change_pp": 0.0
+      },
+      "V7": {
+        "psi": 0.14308,
+        "ks": 0.1434,
+        "missing_change_pp": 0.0
+      },
+      "V8": {
+        "psi": 0.11823,
+        "ks": 0.146,
+        "missing_change_pp": 0.0
+      },
+      "V9": {
+        "psi": 0.05522,
+        "ks": 0.0818,
+        "missing_change_pp": 0.0
+      },
+      "V10": {
+        "psi": 0.06863,
+        "ks": 0.054,
+        "missing_change_pp": 0.0
+      },
+      "V11": {
+        "psi": 0.47008,
+        "ks": 0.198,
+        "missing_change_pp": 0.0
+      },
+      "V12": {
+        "psi": 0.09996,
+        "ks": 0.076,
+        "missing_change_pp": 0.0
+      },
+      "V13": {
+        "psi": 0.02558,
+        "ks": 0.0304,
+        "missing_change_pp": 0.0
+      },
+      "V14": {
+        "psi": 0.07428,
+        "ks": 0.1064,
+        "missing_change_pp": 0.0
+      },
+      "V15": {
+        "psi": 0.40565,
+        "ks": 0.2736,
+        "missing_change_pp": 0.0
+      },
+      "V16": {
+        "psi": 0.0202,
+        "ks": 0.0348,
+        "missing_change_pp": 0.0
+      },
+      "V17": {
+        "psi": 0.06283,
+        "ks": 0.1006,
+        "missing_change_pp": 0.0
+      },
+      "V18": {
+        "psi": 0.03098,
+        "ks": 0.0832,
+        "missing_change_pp": 0.0
+      },
+      "V19": {
+        "psi": 0.05165,
+        "ks": 0.0734,
+        "missing_change_pp": 0.0
+      },
+      "V20": {
+        "psi": 0.10797,
+        "ks": 0.1486,
+        "missing_change_pp": 0.0
+      },
+      "V21": {
+        "psi": 0.18605,
+        "ks": 0.1622,
+        "missing_change_pp": 0.0
+      },
+      "V22": {
+        "psi": 0.36238,
+        "ks": 0.2122,
+        "missing_change_pp": 0.0
+      },
+      "V23": {
+        "psi": 0.24898,
+        "ks": 0.2014,
+        "missing_change_pp": 0.0
+      },
+      "V24": {
+        "psi": 0.22945,
+        "ks": 0.0986,
+        "missing_change_pp": 0.0
+      },
+      "V25": {
+        "psi": 0.53647,
+        "ks": 0.3322,
+        "missing_change_pp": 0.0
+      },
+      "V26": {
+        "psi": 0.22521,
+        "ks": 0.0856,
+        "missing_change_pp": 0.0
+      },
+      "V27": {
+        "psi": 0.09167,
+        "ks": 0.0778,
+        "missing_change_pp": 0.0
+      },
+      "V28": {
+        "psi": 0.97932,
+        "ks": 0.3522,
+        "missing_change_pp": 0.0
+      },
+      "Amount": {
+        "psi": 0.02701,
+        "ks": 0.067,
+        "missing_change_pp": 0.0
+      },
+      "Model score": {
+        "psi": 0.08707,
+        "ks": 0.1176,
+        "missing_change_pp": 0.0
+      }
+    },
+    "injected_faults": {
+      "V1": {
+        "psi": 1.61418,
+        "ks": 0.417,
+        "missing_change_pp": 0.0
+      },
+      "V2": {
+        "psi": 0.0271,
+        "ks": 0.0444,
+        "missing_change_pp": 0.0
+      },
+      "V3": {
+        "psi": 1.54561,
+        "ks": 0.5388,
+        "missing_change_pp": 0.0
+      },
+      "V4": {
+        "psi": 0.24867,
+        "ks": 0.18417,
+        "missing_change_pp": 19.88
+      },
+      "V5": {
+        "psi": 0.35708,
+        "ks": 0.2662,
+        "missing_change_pp": 0.0
+      },
+      "V6": {
+        "psi": 0.10608,
+        "ks": 0.1382,
+        "missing_change_pp": 0.0
+      },
+      "V7": {
+        "psi": 0.14308,
+        "ks": 0.1434,
+        "missing_change_pp": 0.0
+      },
+      "V8": {
+        "psi": 0.11823,
+        "ks": 0.146,
+        "missing_change_pp": 0.0
+      },
+      "V9": {
+        "psi": 0.05522,
+        "ks": 0.0818,
+        "missing_change_pp": 0.0
+      },
+      "V10": {
+        "psi": 0.06863,
+        "ks": 0.054,
+        "missing_change_pp": 0.0
+      },
+      "V11": {
+        "psi": 0.47008,
+        "ks": 0.198,
+        "missing_change_pp": 0.0
+      },
+      "V12": {
+        "psi": 0.09996,
+        "ks": 0.076,
+        "missing_change_pp": 0.0
+      },
+      "V13": {
+        "psi": 0.02558,
+        "ks": 0.0304,
+        "missing_change_pp": 0.0
+      },
+      "V14": {
+        "psi": 0.89876,
+        "ks": 0.4172,
+        "missing_change_pp": 0.0
+      },
+      "V15": {
+        "psi": 0.40565,
+        "ks": 0.2736,
+        "missing_change_pp": 0.0
+      },
+      "V16": {
+        "psi": 0.0202,
+        "ks": 0.0348,
+        "missing_change_pp": 0.0
+      },
+      "V17": {
+        "psi": 0.06283,
+        "ks": 0.1006,
+        "missing_change_pp": 0.0
+      },
+      "V18": {
+        "psi": 0.03098,
+        "ks": 0.0832,
+        "missing_change_pp": 0.0
+      },
+      "V19": {
+        "psi": 0.05165,
+        "ks": 0.0734,
+        "missing_change_pp": 0.0
+      },
+      "V20": {
+        "psi": 0.10797,
+        "ks": 0.1486,
+        "missing_change_pp": 0.0
+      },
+      "V21": {
+        "psi": 0.18605,
+        "ks": 0.1622,
+        "missing_change_pp": 0.0
+      },
+      "V22": {
+        "psi": 0.36238,
+        "ks": 0.2122,
+        "missing_change_pp": 0.0
+      },
+      "V23": {
+        "psi": 0.24898,
+        "ks": 0.2014,
+        "missing_change_pp": 0.0
+      },
+      "V24": {
+        "psi": 0.22945,
+        "ks": 0.0986,
+        "missing_change_pp": 0.0
+      },
+      "V25": {
+        "psi": 0.53647,
+        "ks": 0.3322,
+        "missing_change_pp": 0.0
+      },
+      "V26": {
+        "psi": 0.22521,
+        "ks": 0.0856,
+        "missing_change_pp": 0.0
+      },
+      "V27": {
+        "psi": 0.09167,
+        "ks": 0.0778,
+        "missing_change_pp": 0.0
+      },
+      "V28": {
+        "psi": 0.97932,
+        "ks": 0.3522,
+        "missing_change_pp": 0.0
+      },
+      "Amount": {
+        "psi": 0.3108,
+        "ks": 0.11,
+        "missing_change_pp": 0.0
+      },
+      "Model score": {
+        "psi": 0.04423,
+        "ks": 0.0678,
+        "missing_change_pp": 0.0
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3"
+  }
+}

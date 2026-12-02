@@ -1,0 +1,53 @@
+{
+  "input": "csv_rows_after_cutoff",
+  "input_sha256": "9ca9d91ba9a27f61125890cbe82aa204819b79b3ab77c2d620498376cf6a61c4",
+  "exclusive_time_cutoff": 151320.0,
+  "utc_started_at": "2026-12-02T13:19:21.860226+00:00",
+  "client_environment": {
+    "python": "3.12.16",
+    "os": "Linux",
+    "cpu_count": 9,
+    "cpu_affinity_count": 9,
+    "processor": "x86_64"
+  },
+  "endpoint": "http://127.0.0.1:18766/predict",
+  "health_check": {
+    "status": "ok",
+    "primary_loaded": true,
+    "fallback_loaded": true
+  },
+  "scenarios": [
+    {
+      "clients": 1,
+      "requests": 2000,
+      "successful_primary_predictions": 2000,
+      "failed_requests": {},
+      "warmup_requests": 25,
+      "warmup_failures": {},
+      "elapsed_seconds": 6.0708,
+      "successful_requests_per_second": 329.444,
+      "successful_client_latency_ms": {
+        "mean": 3.022,
+        "p50": 2.863,
+        "p95": 3.695,
+        "p99": 4.994
+      }
+    },
+    {
+      "clients": 4,
+      "requests": 2000,
+      "successful_primary_predictions": 2000,
+      "failed_requests": {},
+      "warmup_requests": 100,
+      "warmup_failures": {},
+      "elapsed_seconds": 7.9193,
+      "successful_requests_per_second": 252.548,
+      "successful_client_latency_ms": {
+        "mean": 15.736,
+        "p50": 15.191,
+        "p95": 22.047,
+        "p99": 29.527
+      }
+    }
+  ]
+}
